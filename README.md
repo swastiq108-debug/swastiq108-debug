@@ -6,10 +6,9 @@
 
 Fun Facts:
 
-. I like coffee
-. Demon Slayer is my favorite anime
-. Hobbies: anime, gym, building things
-
+> I like coffee
+> Demon Slayer is my favorite anime
+> Hobbies: anime, gym, building things
 <!--
 **swastiq108-debug/swastiq108-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
