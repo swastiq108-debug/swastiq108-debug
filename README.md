@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi, I'm Swastiq 👋
+
+## About Me
+- 🌱 Learning: DSA in C++
+- 💬 Ask me about: Python, DSA, C++, C
 
 <!--
 **swastiq108-debug/swastiq108-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
